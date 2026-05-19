@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><img src="slide-content">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katunguru HCIII</title>
+    <style>
+        body {
+            font-family: TIMES monospace;, sans-serif;
+            margin: 5.auto;
+            background-color: #lightgreen;
+        }
+        header {
+            background-color: #green;
+            color: black;
+            padding: 10px;
+            text-align: justify-all;
+        }
+        nav {
+            background-color: #2a5bb8;
+            padding: 15;
+            text-align: justify-all;
+        }
+        nav a {
+            color: white;
+            margin: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #lightcyan;
+            color: white;
+            text-align: justify-all;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KATUNGURU HCIII</h1>
+    <p>Kasese District - Quality Healthcare for All</p>
+</header>
+
+<nav>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-4">
+    <meta name="viewport" content="width=device-width, initial-scale=2.0">
+    <title>KATUNGURU HC III | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+ 
+    <h1>Welcome to KATUNGURU HEALTH CENTRE III</h1>
+     <p>Providing quality primary healthcare services within the community and Queen Elizabeth National Park Katunguru Health Centre III is a critical primary healthcare facility serving the communities surrounding the Katunguru landing site, Lake Katwe Sub-county, and bypassing populations traveling along the busy Kasese-Mbarara highway. Originally Katunguru HCIII operates  as a lower-level Health Centre II, and then the facility underwent a major upgrade funded by the Government of Uganda and the World Bank to attain Health Centre III status. This structural development introduced an expanded Outpatient Department (OPD), dedicated staff quarters, and a modern Maternity Ward designed to support safe deliveries for an immediate catchment area of over 7,500 people living on boundaries shared with Queen Elizabeth National Park wildlife zones</p>
+
+     <nav class="nav-container">
+            <div class="logo"><h2> KATUNGURU HCIII<span>  </span></h2></div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Dynamic JavaScript Slider Structure -->
+    <div class="slider-viewport">
+        <div class="slide active">
+            <img src="images/slide1.jpg" alt="high-quality slider-viewport">
+            <div class="slide-content">
+
+
+
+                <a href="services.html" class="btn-cta">Explore Services</a>
+            </div>
+        </div>
+        <div class="slide">
+            <div class="slide-content">
+                <h1>Modern Maternity Care</h1>
+                <p>Enhancing maternal welfare with specialized and modern delivery facilities built to serve thousands.</p>
+                <a href="about.html" class="btn-cta">Learn More</a>
+            </div>
+        </div>
+        <div class="slide">
+            <img src="images/slide3.jpg" alt="Clinical Lab Work">
+            <div class="slide-content">
+                <h1>24/7 Professional Medical Care</h1>
+                <p>Our dedicated team of health professionals is always ready to save lives along the Kasese-Mbarara corridor.</p>
+                <a href="contact.html" class="btn-cta">Contact Us Now</a>
+            </div>
+        </div>
+    </div>
+
+    <section>
+        <h2 class="section-title">Our Strategic Focus</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>To provide accessible, high-quality, and reliable primary health care to the remote, hard-to-reach, and transit populations around Lake Katwe Sub-county.</p>
+            </div>
+            <div class="card">
+                <h3>Our Vision</h3>
+                <p>To establish a resilient, highly responsive, and patient-centered health facility that guarantees wellness for both community members and wildlife conservation zones.</p>
+            </div>
+            <div class="card">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Katunguru Health Centre III. All Rights Reserved for MOH</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+       
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-15">
+<meta name="viewport" content="width=device-width, initial-scale=5.0">
+<title>About Us | Katunguru Health Centre III</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+ <nav class="nav-container">
+ <div class="logo"><h2>KATUNGURU <span>HCIII</span></h2></div>
+
+<section>
+    <h2 class="section-title">About Our Facility</h2>
+    <p style="text-align: left;-all; max-width:900px; margin: 1 auto 2px;">
+    Katunguru Health Centre III sits on the boundary shared by Kasese District and the natural environments of Queen Elizabeth National Park. We manage crucial medical operations dealing with endemic community infections, emergency roadside stabilization, and specialized clinical operations for regional fishing camps.</p>
+    <a href="/product-page">
+  <img src="images/shoe.png" alt="">
+</a>
+        
+        <h2 class="section-title">Our Medical Team</h2>
+        <div class="team-gallery">
+            <div class="team-card">
+                <img src="images/doc1.jpg" alt="In-charge Officer">
+                <div class="team-info">
+                    <h4>Dr. Baluku Emmanuel</h4>
+                    <p>Senior Medical Officer / In-Charge</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="images/doc2.jpg" alt="Senior Nursing Officer">
+                <div class="team-info">
+                    <h4>Sr. Biira Masika Florence</h4>
+                    <p>Head of Maternal Health</p>
+                </div>
+            </div>
+            <div class="team-card">
+                <img src="images/doc3.jpg" alt="Laboratory Specialist">
+                <div class="team-info">
+                    <h4>Mr. Mumbere Joshua</h4>
+                    <p>Senior Laboratory Technologist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Katunguru Health Centre III. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Katunguru HCIII</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo"><h2>KATUNGURU <span>HCIII</span></h2></div>
+
+    <section>
+        <h2 class="section-title">SERVICES OFFERED</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>1. Outpatient Department (OPD)</h3>
+               
+            </div>
+            <div class="card">
+                <h3>2. Maternal &amp; Antenatal Clinic</h3>
+                
+            </div>
+            <div class="card">
+                <h3>3. Immunization &amp; Child Health</h3>
+               
+            </div>
+            <div class="card">
+                <h3>5. Medical Laboratory Unit</h3>
+                 </div>
+            <div class="card">
+                <h3>5. Safe MAle circumcision </h3>
+                
+            </div>
+            <div class="card">
+                <h3>6. HIV/AIDS Testing &amp; Counseling</h3>
+               
+            </div>
+            <div class="card">
+                <h3>6. Community Preventive Health</h3>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Katunguru Health Centre III. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility Projects | Katunguru HCIII</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo"><h2>KATUNGURU <span>HCIII</span></h2></div>
+            <ul class="nav-menu">
+
+    <section>
+        <h2 class="section-title">Development Projects &amp; Milestones</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>1.4B Shilling Structural Upgrade</h3>
+                <p><strong>Status: Completed</strong><br>Funded by the World Bank and the Central Government, this project successfully transformed the facility from an infrastructure level II status into a health center level III complex.</p>
+            </div>
+            <div class="card">
+                <h3>Modern Maternity Block Installation</h3>
+                <p><strong>Status: Operational</strong><br>Features two fully spacious delivery suites equipped with modern diagnostic units, helping lower maternal mortality rates significantly across the sub-county.</p>
+            </div>
+            <div class="card">
+                <h3>Friendly Staff Quarters Construction</h3>
+                <p><strong>Status: Completed</strong><br>Constructed right next to the Kazinga Channel bridge, these quarters guarantee that primary response nurses and clinical officers remain stationed on-site 24/7.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Katunguru Health Centre III. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility Projects | Katunguru HCIII</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo"><h2>KATUNGURU <span>HCIII</span></h2></div>
+            <ul class="nav-menu">
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Katunguru HCIII, Lake Katwe SubCounty</p>
+        <p><strong>Location:</strong> Kasese District, Busongora South</p>
+        <p><strong>Phone:</strong> +256 773 955 040</p>
+        <p><strong>Email 1:</strong> info@katunguruhc3.org</p>
+        <p><strong>Email 2:</strong> katunguruhciii@gmail.com</p>
+     </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Katunguru Health Centre III. All Rights Reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
